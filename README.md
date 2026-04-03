@@ -1,1 +1,1 @@
-# third
+This is my first GitHub lab work.
